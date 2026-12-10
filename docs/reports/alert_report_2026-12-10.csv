@@ -1,0 +1,69 @@
+Ticker,Nome,Indice,Valuta,Close Prec,Close Att,Var %
+PARA.US,Paramount Global,US,USD,2.48,2.19,-11.69%
+CIEN.US,Ciena Corp,US,USD,264.25,233.57,-11.61%
+URI.US,United Rentals,US,USD,1168.47,1048.82,-10.24%
+NJDCY.US,Nidec (ADR),US,USD,2.66,2.41,-9.35%
+AMAT.US,Applied Materials,US,USD,325.98,296.90,-8.92%
+ETSY.US,Etsy Inc,US,USD,80.76,73.66,-8.79%
+PFG.US,Principal Financial,US,USD,107.47,98.11,-8.71%
+ATEYY.US,Advantest (ADR),US,USD,171.45,156.94,-8.46%
+GNRC.US,Generac Holdings,US,USD,221.83,203.26,-8.37%
+CAT.US,Caterpillar Inc,US,USD,574.87,530.20,-7.77%
+MET.US,MetLife Inc,US,USD,99.05,91.56,-7.56%
+TER.US,Teradyne Inc,US,USD,228.66,211.44,-7.53%
+CE.US,Celanese Corp,US,USD,46.84,43.34,-7.47%
+INTC.US,Intel Corp,US,USD,57.55,53.28,-7.42%
+PRU.US,Prudential Financial,US,USD,117.65,109.08,-7.28%
+LRCX.US,Lam Research,US,USD,191.72,177.87,-7.22%
+HPE.US,Hewlett Packard Enterprise,US,USD,47.15,43.76,-7.19%
+AMD.US,Advanced Micro Devices,US,USD,437.85,407.45,-6.94%
+GLW.US,Corning Inc,US,USD,108.51,101.04,-6.88%
+MRAAY.US,Murata (ADR),US,USD,17.28,16.11,-6.74%
+GEV.US,GE Vernova,US,USD,741.49,691.76,-6.71%
+BLDR.US,Builders FirstSource,US,USD,56.89,53.09,-6.68%
+CDW.US,CDW Corp,US,USD,183.67,171.60,-6.57%
+PWR.US,Quanta Services,US,USD,640.31,598.57,-6.52%
+SWK.US,Stanley Black & Decker,US,USD,106.98,100.16,-6.38%
+SMCI.US,Super Micro Computer,US,USD,23.87,22.37,-6.28%
+STX.US,Seagate Technology,US,USD,537.92,504.57,-6.20%
+SFTBY.US,SoftBank Group (ADR),US,USD,10.80,10.13,-6.20%
+GPN.US,Global Payments,US,USD,92.18,86.48,-6.18%
+NEM.US,Newmont Corp,US,USD,114.58,107.53,-6.15%
+TTWO.US,Take-Two Interactive,US,USD,240.51,225.80,-6.12%
+MCHP.US,Microchip Technology,US,USD,60.91,57.20,-6.09%
+AXON.US,Axon Enterprise,US,USD,409.90,385.31,-6.00%
+RNECY.US,Renesas (ADR),US,USD,8.55,8.04,-5.96%
+EMN.US,Eastman Chemical,US,USD,59.92,56.36,-5.94%
+WDC.US,Western Digital,US,USD,315.12,296.74,-5.83%
+ATO.PA,Atos,PA,EUR,23.74,22.36,-5.81%
+BBWI.US,Bath & Body Works,US,USD,16.90,15.92,-5.80%
+ALGN.US,Align Technology,US,USD,153.87,144.96,-5.79%
+DOV.US,Dover Corp,US,USD,207.62,195.63,-5.77%
+HPQ.US,HP Inc,US,USD,31.11,29.35,-5.66%
+IR.US,Ingersoll Rand,US,USD,88.10,83.11,-5.66%
+DDOG.US,Datadog,US,USD,184.83,174.41,-5.64%
+QCOM.US,Qualcomm Inc,US,USD,160.97,151.96,-5.60%
+FIS.US,Fidelity National Info,US,USD,24.70,23.32,-5.59%
+CBRE.US,CBRE Group,US,USD,140.47,132.66,-5.56%
+ZBRA.US,Zebra Technologies,US,USD,323.63,305.84,-5.50%
+CARR.US,Carrier Global,US,USD,54.17,51.20,-5.48%
+LULU.US,Lululemon Athletica,US,USD,99.64,94.18,-5.48%
+BX.US,Blackstone Inc,US,USD,118.93,112.44,-5.46%
+NVDA.US,NVIDIA Corp,US,USD,132.82,125.57,-5.46%
+STLD.US,Steel Dynamics,US,USD,225.17,212.94,-5.43%
+HUBB.US,Hubbell Inc,US,USD,442.48,418.48,-5.42%
+IP.US,International Paper,US,USD,31.21,29.52,-5.41%
+EMR.US,Emerson Electric,US,USD,161.46,152.84,-5.34%
+AME.US,AMETEK Inc,US,USD,236.94,224.42,-5.28%
+TEL.US,TE Connectivity,US,USD,210.02,198.97,-5.26%
+APH.US,Amphenol Corp,US,USD,77.32,73.26,-5.25%
+TXN.US,Texas Instruments,US,USD,284.52,269.79,-5.18%
+BZZUY.US,Buzzi (ADR),US,USD,24.53,23.26,-5.18%
+AKAM.US,Akamai Technologies,US,USD,113.80,107.94,-5.15%
+LITE.US,Lumentum Holdings,US,USD,582.62,552.60,-5.15%
+DLR.US,Digital Realty,US,USD,170.56,161.80,-5.14%
+KLAC.US,KLA Corp,US,USD,143.60,136.25,-5.12%
+WPP.LSE,WPP plc,LSE,GBX,433.60,411.50,-5.10%
+ADI.US,Analog Devices,US,USD,345.51,327.89,-5.10%
+TPR.US,Tapestry Inc,US,USD,126.37,119.97,-5.06%
+MPWR.US,Monolithic Power,US,USD,1357.80,1289.46,-5.03%
